@@ -31,11 +31,14 @@ psql.exe -U admin mushrooms
 * Przechodzimy do zakładki Aliases
 * Klikamy "+", aby utworzyć nowy alias
 * Wpisujemy następujące dane:
-** Name: Mushrooms
-** Driver: // Wybieramy z listy PostgreSQL
-** URL: jdbc:postgresql://localhost:5432/mushrooms
-** Username: admin
-** Password: admin1
+```bash
+Name: Mushrooms
+Driver: // Wybieramy z listy PostgreSQL
+URL: jdbc:postgresql://localhost:5432/mushrooms
+Username: admin
+Password: admin1
+```
+
 * Klikamy "Test", aby sprawdzić połączenie, następnie klikamy "OK"
 * Klikamy 2 razy na nowo uwtorzonym aliasie, następnie "Connect"
 * W zakładce "SQL" wklejamy zawartość pliku "Mushrooms.sql" z katalogu "backend/db", następnie klikamy "ctrl+Enter"
