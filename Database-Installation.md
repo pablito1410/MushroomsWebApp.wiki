@@ -14,7 +14,7 @@ Wykonujemy w tym folderze z konsoli następujące polecenia:
 ```bash
 psql.exe -U postgres
 ```
-hasło jak dla lokalnego użytkownika
+Zostaniemy poproszeni o podanie hasła. Jest ono identyczne jak dla lokalnego użytkownika w systemie.
 ```bash
 create user admin with superuser password 'admin1';
 create database mushrooms;
