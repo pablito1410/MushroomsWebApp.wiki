@@ -10,7 +10,7 @@ Pobieramy Squirrel'a:
 * [Squirrel](http://squirrel-sql.sourceforge.net/#installation)
 
 W folderze bin, gdzie zainstalowaliśmy postgres'a znajduje się plik psql.exe.
-Wykonujemy w tym folderze następujące polecenia:
+Wykonujemy w tym folderze z konsoli następujące polecenia:
 ```bash
 psql.exe -U postgres
 ```
