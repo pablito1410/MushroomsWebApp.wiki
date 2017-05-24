@@ -6,12 +6,14 @@ Zainstalować Node.js:
 Zainstalować Mavena w wersji co najmniej 3.1:
 * [Maven](https://maven.apache.org/download.cgi)
 
-Zainstalować Angulara CLI:
+Poniższe polecenia wykonujemy w konsoli.
+
+*Zainstalować Angulara CLI:
 ```bash
 npm install -g @angular/cli
 ```
 
-Projekt kompilujemy i uruchamiamy:
+*Projekt kompilujemy i uruchamiamy:
 ```bash
 mvn clean install
 cd backend
