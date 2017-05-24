@@ -22,8 +22,9 @@ grant all privileges on database "mushrooms" to admin;
 \q
 psql.exe -U admin mushrooms
 ```
+W tym momencie możemy zarządzać bazą danych z konsoli. Wygodniej jednak będzie skorzystać z dedykowanego środowiska, np. Squirrela.
 
-* Uruchamiamy plik squirrel-sql.bat z lokalizacji gdzie pobraliśmy Squirrela. 
+* Uruchamiamy plik squirrel-sql.bat z lokalizacji gdzie wcześniej pobraliśmy Squirrela. 
 * Klikamy z lewej strony zakładkę "Drivers"
 * Z listy wyszukujemy "PostgreSQL" i klikamy 2 razy
 * W zakładce "Extra Class Path" klikamy przycisk "Add" i znajdujemy plik ".jar" z PostgreSQL JDBC Driver, który pobraliśmy wcześniej
