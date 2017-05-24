@@ -13,7 +13,7 @@ Poniższe polecenia wykonujemy w konsoli.
 npm install -g @angular/cli
 ```
 
-* Projekt kompilujemy i uruchamiamy:
+* Projekt kompilujemy i uruchamiamy (polecenia wykonujemy w głównym folderze, gdzie znajduje się projekt):
 ```bash
 mvn clean install
 cd backend
