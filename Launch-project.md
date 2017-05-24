@@ -8,12 +8,12 @@ Zainstalować Mavena w wersji co najmniej 3.1:
 
 Poniższe polecenia wykonujemy w konsoli.
 
-*Zainstalować Angulara CLI:
+* Zainstalować Angulara CLI:
 ```bash
 npm install -g @angular/cli
 ```
 
-*Projekt kompilujemy i uruchamiamy:
+* Projekt kompilujemy i uruchamiamy:
 ```bash
 mvn clean install
 cd backend
